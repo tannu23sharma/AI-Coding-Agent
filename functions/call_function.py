@@ -4,7 +4,7 @@ from functions.run_python_file import run_python_file
 from functions.write_file import write_file
 from google.genai import types
 
-working_directory = "."
+working_directory = "calculator"
 def call_function(function_call_part, verbose=False):
     if verbose:
         print(
